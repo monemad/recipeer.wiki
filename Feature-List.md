@@ -39,8 +39,8 @@
   - viewed recipes `*`
   - recipes related to the currently rendered recipe
 
-# 7. Grocery List `*`
-- Add (Create) items to grocery list
+# 7. Shopping List `*`
+- Add (Create) items to shopping list
   - Can add all ingredients from a recipe
 - View (Read) your shopping list from profile page
 - Edit (Update) quantities of items on shopping list
