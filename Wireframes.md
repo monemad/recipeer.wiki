@@ -4,6 +4,6 @@
 
 ![Discover](https://i.imgur.com/SL7yZXL.png)
 
-![Recipe](https://i.imgur.com/KRMJcZs.png)
+![Recipe](https://i.imgur.com/tmtmG2P.png)
 
 ![Profile](https://i.imgur.com/TzgAzAg.png)
