@@ -17,11 +17,11 @@
 - Edit (Update) recipes
 - Delete (Destroy) recipes
 
-# 3. Reviews
-- Post (Create) reviews
-- View (Read) reviews with associates recipes
-- Edit (Update) reviews
-- Delete (Destroy) reviews
+# 3. Feedback
+- Post (Create) feedback
+- View (Read) feedback with associates recipes
+- Edit (Update) feedback
+- Delete (Destroy) feedback
 
 # 4. Rating
 - Add (Create) a rating from 1-5
