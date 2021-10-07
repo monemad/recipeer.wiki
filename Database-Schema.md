@@ -1,1 +1,1 @@
-![Recipeer Database Schema](https://i.imgur.com/Q2r9Ddp.png)
+![Recipeer Database Schema](https://i.imgur.com/YXWO9ep.png)
