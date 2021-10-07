@@ -9,6 +9,9 @@ List of all frontend routes in Recipeer
 ## [API Routes](https://github.com/monemad/recipeer/wiki/API-Routes)
 Backend API routes to interact with the database
 
+## [React Components](https://github.com/monemad/recipeer/wiki/React-Components)
+List of all React components in Recipeer
+
 ## [Database Schema](https://github.com/monemad/recipeer/wiki/Database-Schema)
 Recipeer's database schema
 
